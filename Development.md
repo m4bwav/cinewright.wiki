@@ -14,7 +14,7 @@ python scripts/cine.py kb due            # entries past their re-check interval
 At v0.3.0 the suite runs 140 tests:
 
 ```text
-Ran 138 tests in 44.510s
+Ran 140 tests in 95.859s
 
 OK
 ```
