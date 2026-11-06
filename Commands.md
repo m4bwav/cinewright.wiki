@@ -1,4 +1,4 @@
-`cine.py` has seven command groups. The outputs below come from a clone of the v0.2.0 tag, run from its root. Every skill ships the same runtime as `scripts/cine.py`; the repository's `scripts/cine.py` adds maintainer commands ([Development](Development)).
+`cine.py` has seven command groups. The outputs below come from a clone of the v0.2.0 tag (the commands did not change in 0.3.0), run from its root. Every skill ships the same runtime as `scripts/cine.py`; the repository's `scripts/cine.py` adds maintainer commands ([Development](Development)).
 
 ```text
 usage: cine.py [-h] {kb,cards,compile,continuity,qc,takes,voice} ...

@@ -11,7 +11,7 @@ python scripts/cine.py zip cinewright-continuity   # claude.ai upload ZIP in dis
 python scripts/cine.py kb due            # entries past their re-check interval
 ```
 
-At v0.2.0 the suite runs 138 tests:
+At v0.3.0 the suite runs 140 tests:
 
 ```text
 Ran 138 tests in 44.510s

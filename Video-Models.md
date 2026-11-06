@@ -7,10 +7,11 @@
 | `runway-gen-4-5.md` | Runway Gen-4.5 |
 | `luma-ray-3-2.md` | Luma Ray3.2 |
 | `seedance-2-5.md` | Seedance 2.5 |
-| `gemini-omni.md` | Gemini Omni Flash |
+| `gemini-omni.md` | Gemini Omni 1.2 Flash |
 | `minimax-h3.md` | MiniMax H3 |
 | `ltx-2.md` | LTX-2 (open weights) |
 | `wan-2-2.md` | Wan 2.2 (open weights) |
+| `viggle-remake.md` | Viggle Remake (repair and motion remake) |
 
 Pick a model with `--model`, for example `--model veo` or `--model minimax-h3`. A model with no card is refused ([Commands](Commands#compile)).
 
