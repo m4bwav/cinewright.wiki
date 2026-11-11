@@ -23,6 +23,7 @@ continuity diff: 3 cards, 2 errors, 0 warnings
 - [Commands](Commands): every `cine.py` command group, with real output.
 - [Video models](Video-Models): the nine model cards the compiler targets.
 - [FAQ](FAQ): rendering, costs, which model, privacy, other hosts.
+- [Works with](Works-With): the plugins it pairs with and why.
 - [Versions and upgrading](Versions-and-Upgrading): the releases and what changed.
 - [Development](Development): tests, the knowledge base, budgets, how a release is made.
 

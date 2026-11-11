@@ -8,6 +8,7 @@ Using it
 - [Commands](Commands)
 - [Video models](Video-Models)
 - [FAQ](FAQ)
+- [Works with](Works-With)
 
 The releases
 
