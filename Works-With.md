@@ -29,3 +29,7 @@ When a film adapts a book, readwright finds the fight or scene passages (names, 
 ## tokenwright
 
 Film sessions run long, with many reads and render logs. tokenwright measures where a session's tokens went and teaches the habits that cut them. Use it when a cinewright session feels slow or expensive.
+
+## fractalwright
+
+[fractalwright](https://github.com/m4bwav/fractalwright): fractalwright renders fractal zooms and stills, and cinewright encodes, cuts and delivers them as finished video.
