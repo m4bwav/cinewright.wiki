@@ -35,7 +35,7 @@ Not tested on macOS; written from <https://ollama.com/download/mac>, read 2026-1
 
 ## Linux
 
-Not tested on Linux. The official guide at <https://github.com/ollama/ollama/blob/main/docs/linux.md> offers a manual install from a release archive; read it and follow its "Manual install" steps.
+Not tested on Linux. The official guide at <https://docs.ollama.com/linux>, read 2026-12-06, offers a manual install from a release archive; follow its "Manual install" steps.
 
 ## Pull the judge model
 
