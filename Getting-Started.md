@@ -13,9 +13,14 @@ The three install routes for Claude Code, Copilot CLI and `gh skill` were proved
 
 ## What it needs
 
-- Python 3.9 or newer. `cine.py` uses only the standard library.
-- ffmpeg and ffprobe for the `qc` and `voice` commands, which read clips you already have.
-- Optional: a local Ollama vision model for `qc judge`.
+New to this? Do these in order, skipping any you already have.
+
+1. Python 3.9 or newer. `cine.py` uses only the standard library. Skip if `python --version` prints 3.9 or later; otherwise see [Install Python](Install-Python).
+2. ffmpeg and ffprobe, for the `qc` and `voice` commands, which read clips you already have. Skip if `ffmpeg -version` works or you will not review takes; otherwise see [Install ffmpeg](Install-Ffmpeg).
+3. Optional: a local Ollama vision model for `qc judge`. See [Install Ollama](Install-Ollama).
+4. The plugin, as in [Install](#install) above.
+
+Stuck? See [Troubleshooting](Troubleshooting).
 
 ## First steps
 

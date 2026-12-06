@@ -1,5 +1,3 @@
-# Works with
-
 cinewright directs the film: logline, shots, bibles, prompts, QC, edit and delivery. Neighbouring plugins own voices, effects, music, 3D and reviews. They pass files on disk (`voices.json`, `sounds.json`, a cue list, a polywright asset folder, an askwright page) and never import each other, so each pairing is optional.
 
 ## The soundtrack: voicewright, sfxwright, musicwright

@@ -1,8 +1,15 @@
 [Home](Home)
 
-Using it
+Setup
 
 - [Getting started](Getting-Started)
+- [Install Python](Install-Python)
+- [Install ffmpeg](Install-Ffmpeg)
+- [Install Ollama](Install-Ollama)
+- [Troubleshooting](Troubleshooting)
+
+Using it
+
 - [The skills](The-Skills)
 - [The pipeline](The-Pipeline)
 - [Commands](Commands)
