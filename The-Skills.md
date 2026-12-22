@@ -7,7 +7,7 @@ Sixteen skills in three plugins. Each skill's `SKILL.md` is a short router to on
 | `cinewright` | the director: takes a film request and routes it through the other skills |
 | `cinewright-shots` | shot list and coverage |
 | `cinewright-continuity` | the script supervisor: axis, eyelines, screen direction, wardrobe, props, light, checked card by card |
-| `cinewright-genvideo` | the prompt compiler and the model cards for [nine video models](Video-Models) |
+| `cinewright-genvideo` | the prompt compiler and the model cards for [the video models](Video-Models) |
 | `cinewright-qc` | take review with ffmpeg: contact sheets, spec, loudness, machine checks, rubrics |
 
 ## cinewright-craft (deeper craft)

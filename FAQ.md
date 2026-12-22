@@ -8,7 +8,7 @@ No. `cine.py` makes no network calls. `qc judge` talks to a local Ollama server 
 
 ## Which video model should I use?
 
-Any of the [nine with a card](Video-Models). The cards are written so the same shot cards compile to each; changing models means compiling again with another `--model`, not rewriting the film.
+Any [model with a card](Video-Models). The cards are written so the same shot cards compile to each; changing models means compiling again with another `--model`, not rewriting the film.
 
 ## Why did continuity refuse my shot?
 

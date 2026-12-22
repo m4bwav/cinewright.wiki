@@ -2,6 +2,7 @@ The repository's map is [CODEMAP.md](https://github.com/m4bwav/cinewright/blob/m
 
 ## Commands
 
+<!-- commands: skip (the maintainers' scripts/cine.py, not the tool that ships) -->
 ```sh
 python -m unittest discover -s tests     # tests
 python scripts/cine.py kb lint           # schemas, links, copies, manifests
@@ -38,4 +39,5 @@ budget: YELLOW (tokens are bytes / 4, an estimate)
 
 ## Releases
 
+<!-- commands: skip (the maintainers' scripts/cine.py) -->
 A release carries one version across `.claude-plugin/marketplace.json` and the three plugins, a `vX.Y.Z` tag, and one claude.ai ZIP per skill (built with `cine.py zip`) attached to the GitHub release.
