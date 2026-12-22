@@ -13,6 +13,7 @@ Using it
 - [The skills](The-Skills)
 - [The pipeline](The-Pipeline)
 - [Commands](Commands)
+- [Command list](Command-List)
 - [Video models](Video-Models)
 - [FAQ](FAQ)
 - [Works with](Works-With)
