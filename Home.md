@@ -20,7 +20,7 @@ continuity diff: 3 cards, 2 errors, 0 warnings
 - [Getting started](Getting-Started): install on Claude Code, Copilot CLI, `gh skill` or claude.ai, and the first commands.
 - [The skills](The-Skills): what each of the sixteen skills owns, by plugin.
 - [The pipeline](The-Pipeline): brief to script, shot cards, bibles, continuity, compiled prompts and take review.
-- [Commands](Commands): every `cine.py` command group, with real output.
+- [Commands](Commands): the `cine.py` commands in use, with real output.
 - [Command list](Command-List): every command of `cine.py` 0.6.43 with its options, from the tool's own help.
 - [Video models](Video-Models): the nine model cards the compiler targets.
 - [FAQ](FAQ): rendering, costs, which model, privacy, other hosts.
