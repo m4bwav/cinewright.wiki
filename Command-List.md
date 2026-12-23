@@ -1,6 +1,6 @@
 <!-- wikiwright commands: written from the tool's own help. Run the command again instead of editing. -->
 
-Every command of `cine.py` 0.6.43, printed from the tool's own help.
+Every command of `cine.py` 0.6.44, printed from the tool's own help.
 
 | command | what it does |
 |---|---|

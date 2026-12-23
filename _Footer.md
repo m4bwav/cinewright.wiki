@@ -1,1 +1,1 @@
-This wiki describes cinewright 0.3.0 and was last updated on 2026-11-05. The plugin is MIT licensed. Report problems in the [issues](https://github.com/m4bwav/cinewright/issues). The [command list](Command-List) is from 0.6.43.
+This wiki describes cinewright 0.3.0 and was last updated on 2026-11-05. The plugin is MIT licensed. Report problems in the [issues](https://github.com/m4bwav/cinewright/issues). The [command list](Command-List) is from 0.6.44.
